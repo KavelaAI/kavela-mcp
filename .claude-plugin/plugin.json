@@ -1,0 +1,24 @@
+{
+  "name": "kavela",
+  "version": "1.0.0",
+  "description": "Cloud backend to build, test, and host live web apps from your AI: sign-in, database, server routes, AI agents, schedules, multiplayer, payments, WhatsApp shops, and embeddable agents for any site.",
+  "author": {
+    "name": "Kavela AI Pte. Ltd.",
+    "email": "support@kavela.ai"
+  },
+  "homepage": "https://kavela.ai/mcp",
+  "repository": "https://github.com/KavelaAI/kavela-mcp",
+  "license": "MIT",
+  "keywords": [
+    "kavela",
+    "kavela.ai",
+    "kavela.app",
+    "kavela-apps"
+  ],
+  "displayName": "Kavela",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://kavela.ai/mcp",
+  "supportUrl": "https://kavela.ai/support",
+  "privacyPolicyUrl": "https://kavela.ai/privacy",
+  "termsOfServiceUrl": "https://kavela.ai/tos"
+}

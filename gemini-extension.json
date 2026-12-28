@@ -1,0 +1,10 @@
+{
+  "name": "kavela",
+  "version": "1.0.0",
+  "description": "Cloud backend to build, test, and host live web apps from your AI: sign-in, database, server routes, AI agents, schedules, multiplayer, payments, WhatsApp shops, and embeddable agents for any site.",
+  "mcpServers": {
+    "kavela": {
+      "httpUrl": "https://mcp.kavela.ai/mcp"
+    }
+  }
+}

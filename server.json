@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.kavela/app-builder-deploy-hosting",
+  "title": "Kavela",
+  "description": "Build & host web apps: auth, database, APIs, AI agents, schedules, multiplayer, payments, WhatsApp.",
+  "version": "3.0.1",
+  "websiteUrl": "https://kavela.ai",
+  "icons": [
+    {
+      "src": "https://kavela.ai/images/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.kavela.ai/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/KavelaAI/kavela-mcp",
+    "source": "github"
+  }
+}

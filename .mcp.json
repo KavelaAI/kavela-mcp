@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kavela": {
+      "type": "http",
+      "url": "https://mcp.kavela.ai/mcp"
+    }
+  }
+}
