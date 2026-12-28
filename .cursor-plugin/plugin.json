@@ -1,6 +1,6 @@
 {
   "name": "kavela",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Cloud backend to build, test, and host live web apps from your AI: sign-in, database, server routes, AI agents, schedules, multiplayer, payments, WhatsApp shops, and embeddable agents for any site.",
   "author": {
     "name": "Kavela AI Pte. Ltd.",

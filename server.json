@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.kavela/app-builder-deploy-hosting",
   "title": "Kavela",
-  "description": "Build & host web apps: auth, database, APIs, AI agents, schedules, multiplayer, payments, WhatsApp.",
-  "version": "3.0.1",
-  "websiteUrl": "https://kavela.ai",
+  "description": "Build and host live web apps from your AI: auth, database, agents, schedules, payments, WhatsApp.",
+  "version": "3.0.2",
+  "websiteUrl": "https://kavela.ai/mcp",
   "icons": [
     {
       "src": "https://kavela.ai/images/icon-512.png",

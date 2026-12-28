@@ -133,11 +133,12 @@ Kavela supplies all of the cloud backend plumbing behind one MCP connection:
 
 ## Pricing
 
-- **Apps:** Two apps are free, then **$4.49 once per app**.
-- **Starting credit:** **$10 credit** to start.
+- **Starting credit:** **$10 credit** when you join.
+- **Publishing an app:** First **two apps are free** to publish, then **$4.49 once per app** (which includes **$0.50** of use).
 - **Updates:** Free.
-- **Hosting:** **$0.20/month** for a static app, or **$1.20/month** for an app that saves data.
-- **AI, media, and schedules:** On a new app, the maker pays visitors' AI and media up to a changeable per-person cap, after which visitors use their own credits or AI plan. Schedules are paid by whoever enables them. On WhatsApp, the maker pays for assistant replies up to a configurable daily cap.
+- **Hosting and traffic:** **$0.20/month** for a static app, or **$1.20/month** for an app that saves data, plus **$15 per million page loads and calls**.
+- **AI, media, and schedules:** On a new app, the maker pays visitors' AI and media up to a changeable per-person cap, after which visitors use their own credits or AI plan (or makers can set visitors to pay from the first message). Schedules are paid by whoever enables them. On WhatsApp, the maker pays for assistant replies up to a daily cap they set.
+- **MCP wallet vs. Studio Free plan:** Accounts with no monthly plan publishing through Kavela MCP use the pay-as-you-go hosting wallet above, while Kavela Studio's Free plan has its own allowance of up to 5 apps and 15,000 visits a day.
 
 ---
 
