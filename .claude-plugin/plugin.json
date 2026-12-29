@@ -1,7 +1,7 @@
 {
   "name": "kavela",
-  "version": "1.0.1",
-  "description": "Cloud backend to build, test, and host live web apps from your AI: sign-in, database, server routes, AI agents, schedules, multiplayer, payments, WhatsApp shops, and embeddable agents for any site.",
+  "version": "1.1.0",
+  "description": "MCP server and skills to build and host AI agents, paid AI services, student portfolio sites, published artifacts, replaced Custom GPTs, and WhatsApp business agents that collect payments.",
   "author": {
     "name": "Kavela AI Pte. Ltd.",
     "email": "support@kavela.ai"
