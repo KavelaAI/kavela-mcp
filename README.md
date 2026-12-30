@@ -1,5 +1,7 @@
 # Kavela MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kavelaai-kavela-mcp-aefdfd00/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kavelaai-kavela-mcp-aefdfd00)
+
 **Ship apps without coding skills. Share them instantly.**
 
 Kavela MCP (`https://mcp.kavela.ai/mcp`) is a remote Streamable HTTP Model Context Protocol server with OAuth 2.1 authentication (dynamic client registration and client ID metadata documents). It supplies the cloud backend and hosting plumbing for apps your AI builds, with no server setup and no API keys in code.
