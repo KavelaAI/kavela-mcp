@@ -1,7 +1,7 @@
 {
   "name": "kavela",
-  "version": "1.1.0",
-  "description": "MCP server and skills to build and host AI agents, paid AI services, student portfolio sites, published artifacts, replaced Custom GPTs, and WhatsApp business agents that collect payments.",
+  "version": "1.2.0",
+  "description": "MCP server and skills to build and host AI agents, paid AI services, student portfolio sites, published artifacts, and replaced Custom GPTs.",
   "author": {
     "name": "Kavela AI Pte. Ltd.",
     "email": "support@kavela.ai"

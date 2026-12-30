@@ -167,7 +167,7 @@ Apps requiring a custom long-running server binary or an external database engin
 Kavela receives only the arguments and files your AI sends to Kavela's 14 MCP tools. It does not receive the rest of your chat history. Connecting uses OAuth 2.1 in your browser with no API keys pasted into prompts.
 
 **What runs on my computer when I use the skills?**
-Skills have your AI build files in your project folder with its tools. Small text files go through the tool with no command. For a built folder, `deploy_preview` returns one command (`tar` piped to `curl`) sending only that output folder to `https://mcp.kavela.ai` with a 15-minute link; `get_code` returns a command writing starter files. Your AI asks per its settings. Nothing installs in the background, and no hooks run.
+Your AI builds files in your project folder with its own tools. Small text files go through the connector, with no command. For a bigger built folder, the skill holds one fixed command (`tar` piped to `curl`) that sends only the folder you were told about to `https://mcp.kavela.ai`; the only thing it takes from our server is the upload address, which works for 15 minutes. The skills run no command or script that our server sends. Nothing installs in the background, and no hooks run.
 
 ---
 
